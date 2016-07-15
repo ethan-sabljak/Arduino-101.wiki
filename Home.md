@@ -65,11 +65,17 @@ For more details on the Arduino/Genuino 101, see the [product page](https://www.
 Here a list of tutorials that will help you in making very cool things!
 
 [CurieIMU Orientation Visualiser](https://www.arduino.cc/en/Tutorial/Genuino101CurieIMUOrientationVisualiser)
+
 [CurieIMU Step Count](https://www.arduino.cc/en/Tutorial/Genuino101CurieIMUStepCount)
+
 [CurieIMU Raw data example](https://www.arduino.cc/en/Tutorial/Genuino101CurieIMURawImuDataSerial)
+
 [CurieIMU tap detection](https://www.arduino.cc/en/Tutorial/Genuino101CurieIMUTapDetect)
+
 [CurieIMU Shock detection](https://www.arduino.cc/en/Tutorial/Genuino101CurieIMUShockDetect)
+
 [CurieBLE Smartphone Led interaction ](https://www.arduino.cc/en/Tutorial/Genuino101CurieBLECallbackLED)
+
 [CurieBLE Heart Rate Monitor](https://www.arduino.cc/en/Tutorial/Genuino101CurieBLEHeartRateMonitor)
 
 more examples on the respective library pages
